@@ -1,0 +1,15 @@
+{
+  "name": "koran-structure",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "الهيكل الأولي لموقع القران الكريم مكتوب - روابط وعناوين فقط",
+  "scripts": {
+    "extract": "node scripts/extract.mjs",
+    "content": "node scripts/fetch-content.mjs",
+    "build": "node scripts/build.mjs",
+    "serve": "node scripts/serve.mjs",
+    "check": "node scripts/check.mjs",
+    "all": "npm run extract && npm run build"
+  }
+}
